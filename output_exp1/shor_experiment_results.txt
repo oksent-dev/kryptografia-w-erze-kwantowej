@@ -1,0 +1,28 @@
+===============================================
+  Shor - symulacja faktoryzacji liczby 15
+===============================================
+N = 15, a = 2, shots = 1024, max_attempts = 5
+
+===== Próba 0 (N=15, a=2) =====
+Liczba różnych wyników pomiaru: 4
+Top 5 wyników pomiaru (bitstring : liczba):
+  00000000 : 270
+  01000000 : 260
+  11000000 : 249
+  10000000 : 245
+
+Analiza bitstringu: 00000000, wartość = 0
+  Szacowany rząd r = None
+
+Analiza bitstringu: 01000000, wartość = 64
+  Szacowany rząd r = 4
+*** ZNALEZIONO NIEBANALNE DZIELNIKI: 3 i 5 ***
+[INFO] Wykres zapisano do pliku: output\shor_histogram.png
+
+===============================================
+  PODSUMOWANIE EKSPERYMENTU
+===============================================
+Znalezione dzielniki N=15: p=3, q=5
+Rząd r = 4
+Bitstring powiązany z sukcesem: 01000000
+Liczba prób: 1

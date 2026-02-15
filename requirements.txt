@@ -1,0 +1,8 @@
+qiskit
+qiskit-aer
+liboqs-python
+cryptography
+numpy
+pandas
+matplotlib
+seaborn

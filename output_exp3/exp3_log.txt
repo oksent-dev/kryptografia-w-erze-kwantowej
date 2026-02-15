@@ -1,0 +1,59 @@
+===========================================================
+  Eksperyment 3: Protokół BB84
+===========================================================
+
+===========================================================
+  [1/2] SCENARIUSZE BB84 (wiele prób)
+===========================================================
+
+Scenariusz: Idealny kanał
+  Średni QBER:         0.00% +/- 0.00%
+  Średnia efektywność: 37.86% +/- 2.91%
+  Średnia długość klucza: 75.7 +/- 5.8
+  Wskaźnik detekcji (secure=False): 0.0%
+
+Scenariusz: Szum 3%
+  Średni QBER:         1.64% +/- 2.90%
+  Średnia efektywność: 37.45% +/- 2.64%
+  Średnia długość klucza: 74.9 +/- 5.3
+  Wskaźnik detekcji (secure=False): 2.0%
+
+Scenariusz: Szum 5%
+  Średni QBER:         3.19% +/- 3.87%
+  Średnia efektywność: 37.64% +/- 3.30%
+  Średnia długość klucza: 75.3 +/- 6.6
+  Wskaźnik detekcji (secure=False): 8.0%
+
+Scenariusz: Szum 10%
+  Średni QBER:         6.67% +/- 4.16%
+  Średnia efektywność: 37.73% +/- 2.29%
+  Średnia długość klucza: 75.5 +/- 4.6
+  Wskaźnik detekcji (secure=False): 20.0%
+
+Scenariusz: Podsłuch (bez szumu)
+  Średni QBER:         27.67% +/- 8.71%
+  Średnia efektywność: 37.13% +/- 3.10%
+  Średnia długość klucza: 74.3 +/- 6.2
+  Wskaźnik detekcji (secure=False): 98.0%
+
+Scenariusz: Podsłuch + szum 3%
+  Średni QBER:         24.87% +/- 8.53%
+  Średnia efektywność: 37.78% +/- 2.95%
+  Średnia długość klucza: 75.6 +/- 5.9
+  Wskaźnik detekcji (secure=False): 100.0%
+
+Zapisano wykres: output_exp3\bb84_qber_scenarios.png
+
+===========================================================
+  [2/2] ANALIZA PRAWDOPODOBIEŃSTWA WYKRYCIA EWY
+===========================================================
+
+Sprawdzane bity:  10 | wykryto: 73.0% | teoria: 94.4%
+Sprawdzane bity:  20 | wykryto: 91.0% | teoria: 99.7%
+Sprawdzane bity:  30 | wykryto: 96.0% | teoria: 100.0%
+Sprawdzane bity:  50 | wykryto: 100.0% | teoria: 100.0%
+Sprawdzane bity:  72 | wykryto: 100.0% | teoria: 100.0%
+Sprawdzane bity: 100 | wykryto: 100.0% | teoria: 100.0%
+Zapisano wykres: output_exp3\bb84_detection_probability.png
+
+[INFO] Eksperyment 3 zakończony. Wyniki w folderze: output_exp3

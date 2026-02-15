@@ -1,0 +1,23 @@
+===========================================================
+  Eksperyment 2: Kryptografia Postkwantowa (Benchmark)
+===========================================================
+
+[1/3] Rozpoczynanie benchmarku KEM (ML-KEM vs RSA)...
+  -> Testowanie PQC: ML-KEM-512
+  -> Testowanie PQC: ML-KEM-768
+  -> Testowanie PQC: ML-KEM-1024
+  -> Testowanie Classical: RSA-2048
+  -> Testowanie Classical: RSA-4096
+
+[2/3] Rozpoczynanie benchmarku Podpisów (ML-DSA vs RSA/ECDSA)...
+  -> Testowanie PQC: ML-DSA-44
+  -> Testowanie PQC: ML-DSA-65
+  -> Testowanie PQC: SPHINCS+-SHA2-128s-simple
+  -> Testowanie Classical: RSA-2048
+  -> Testowanie Classical: ECDSA-P256
+
+[3/3] Rozpoczynanie benchmarku AES...
+
+[4/4] Generowanie wykresów...
+
+[INFO] Zakończono eksperyment 2. Wyniki zapisano w 'output_exp2'.
